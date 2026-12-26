@@ -1,0 +1,12 @@
+[submodule "lib/SQLiteCpp"]
+	path = lib/SQLiteCpp
+	url = https://github.com/SRombauts/SQLiteCpp.git
+[submodule "lib/mariadb-connector-c"]
+	path = lib/mariadb-connector-c
+	url = https://github.com/mariadb-corporation/mariadb-connector-c.git
+[submodule "lib/hiredis"]
+	path = lib/hiredis
+	url = https://github.com/redis/hiredis.git
+[submodule "lib/yaml-cpp"]
+	path = lib/yaml-cpp
+	url = https://github.com/jbeder/yaml-cpp.git
